@@ -412,3 +412,12 @@ Current focus:
 ---
 
 **#MehendiPrinciple | #LongewalaDoctrine | #GumnamKuheliPrinciple | #NeelkanthProtocol | #BhairabBattalion**
+
+
+## ⚛️ Quantum Readiness — Prototype Boundary
+
+The Logic Drift Sentinel prototype may be used to demonstrate governance monitoring concepts relevant to cryptographic configuration drift, inventory gaps, policy deviations, and evidence reconciliation. This does **not** mean the prototype currently scans cryptographic assets, implements PQC, validates cryptographic algorithms, or provides quantum-safe protection.
+
+Any future integration must be separately engineered and tested. AI-generated findings may support investigation but cannot authorise key, certificate, trust-store, protocol, or algorithm changes. Human approval, approved policy, independent verification, and auditable rollback remain mandatory.
+
+Design boundary and integration notes: [docs/quantum-readiness-boundaries.md](docs/quantum-readiness-boundaries.md).
