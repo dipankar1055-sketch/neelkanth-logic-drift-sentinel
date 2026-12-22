@@ -1,5 +1,7 @@
 # 🛡️ NEELKANTH GOVERNANCE INITIATIVE
 
+<a href="https://lounge.ai/@dipankar1055-sketch"><img src="https://lounge.ai/api/badge/dipankar1055-sketch" alt="Dipankar Kundu on AI Lounge" height="28"></a>
+
 ## 🏛️ Enterprise Decision Governance Framework™
 
 ### Vision
