@@ -29,7 +29,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github)](https://github.com/dipankar1055-sketch/neelkanth-logic-drift-sentinel)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/dipankar2026p)
 
-**Microsoft Foundry IQ‑powered AI Governance Agent for BFSI – detecting Logic Drift and enforcing Human‑on‑the‑Loop (HOTL) governance.**
+**Neelkanth Protocol prototype and simulation repository for BFSI governance concepts, including Logic Drift monitoring and Human‑on‑the‑Loop (HOTL) decision controls.**
 
 ---
 
@@ -41,11 +41,13 @@
 
 ## 📌 Executive Summary
 
+**Maturity boundary:** prototype / simulation demonstration. No customer-authorised pilot or production deployment is asserted by this repository. Simulation metrics remain illustrative and model-derived unless a separate evidence record explicitly establishes otherwise.
+
 The Neelkanth Protocol is an AI Governance Agent built for Banking, Financial Services and Insurance (BFSI) operations. It continuously detects **Logic Drift**, enforces **Human‑on‑the‑Loop (HOTL)** governance, preserves institutional memory, and maintains audit‑ready decision trails at enterprise scale.
 
 Built around the **#MehendiPrinciple**, **#LongewalaDoctrine**, and **#GumnamKuheliPrinciple**, the protocol transforms governance from reactive remediation into autonomous **Governance‑as‑Code**.
 
-The solution was validated through a compressed **3,000‑day operational simulation** representing a 1,000+ FTE BFSI environment spanning 20 operational Lines of Business (LOBs).
+The repository documents a compressed **3,000‑day-equivalent simulation exercise** using an illustrative 1,000+ FTE BFSI model spanning 20 operational Lines of Business (LOBs). This is simulation evidence only; it is not independent validation, an authorised customer pilot or a production deployment.
 
 **Locked final metrics (DELTA audit, June 5, 2026):**
 
@@ -70,7 +72,7 @@ The solution was validated through a compressed **3,000‑day operational simula
 | Audit Completeness | 99.5% |
 
 **Logic Drift Tax:**  
-The annualised Logic Drift Tax exposure for a 1,000+ FTE BFSI operation is ₹20.9 Cr. The Neelkanth Protocol avoided ₹18.2 Cr of that exposure during the 3,000‑day equivalent simulation.
+The annualised Logic Drift Tax exposure for a 1,000+ FTE BFSI operation is ₹20.9 Cr. The simulation modelled ₹18.2 Cr of exposure reduction during the 3,000‑day-equivalent scenario. This is an illustrative, model-derived result—not realised savings, customer benefit, revenue or independently verified loss avoidance.
 
 ---
 
