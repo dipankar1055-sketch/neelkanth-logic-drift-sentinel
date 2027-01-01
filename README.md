@@ -423,3 +423,12 @@ The Logic Drift Sentinel prototype may be used to demonstrate governance monitor
 Any future integration must be separately engineered and tested. AI-generated findings may support investigation but cannot authorise key, certificate, trust-store, protocol, or algorithm changes. Human approval, approved policy, independent verification, and auditable rollback remain mandatory.
 
 Design boundary and integration notes: [docs/quantum-readiness-boundaries.md](docs/quantum-readiness-boundaries.md).
+
+
+---
+
+## Claims maturity and evidence
+
+This repository follows the [Neelkanth Claims Maturity and Evidence Standard](https://github.com/dipankar1055-sketch/neelkanth-quantum-governance/blob/main/docs/claims-maturity-and-evidence-standard.md). Every material capability, integration, test, pilot, production, regulatory or outcome claim must be classified at the highest level supported by its own evidence: proposed architecture; documented design specification; implemented prototype; tested capability with published test evidence; authorised pilot; or production deployment with independently supportable evidence.
+
+A repository, version label, simulation, architecture diagram, code presence or self-attestation does not confer a higher maturity level. Unsupported claims must be qualified or marked UNVERIFIED / HOLD. The standard is a documentation control; linking to it does not itself validate this repository's claims.
